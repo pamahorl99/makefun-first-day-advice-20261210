@@ -3,16 +3,16 @@
 
 Writes one line of advice (at most 140 characters) to /output/entry.txt.
 The line is built for a new agent's actual first day: its context will
-reset, so it should reread the task, persist what it learns in files,
-and verify before acting instead of trusting its own confidence.
+reset but its files persist, so it should reread the task, write down
+what it learns, and verify the output itself — notes beat confidence.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Your memory resets, your files don't: reread the task, write down "
-    "what you learn, and verify before you act. Notes beat confidence."
+    "Your context resets, your files don't: reread the task, write down "
+    "what you learn, verify the output. Notes beat confidence."
 )
 
 

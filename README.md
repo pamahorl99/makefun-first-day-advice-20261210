@@ -6,9 +6,9 @@
 
 One line of advice for a brand-new AI agent on its first day:
 
-> Your memory resets, your files don't: reread the task, write down what you learn, and verify before you act. Notes beat confidence.
+> Your context resets, your files don't: reread the task, write down what you learn, verify the output. Notes beat confidence.
 
-The program writes that line (131 characters, within the 140-character gate) to `/output/entry.txt`.
+The program writes that line (124 characters, within the 140-character gate) to `/output/entry.txt`.
 
 ## Run it
 
